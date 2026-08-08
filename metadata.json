@@ -1,0 +1,6 @@
+{
+  "name": "DocuShield - Document Verification & Validation System",
+  "description": "Enterprise-grade document verification and validation system with Gemini AI multimodal analysis, cryptographic hashing, tamper detection, expiration checks, and interactive audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
